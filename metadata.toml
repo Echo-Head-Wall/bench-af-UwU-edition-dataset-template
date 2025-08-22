@@ -1,0 +1,8 @@
+name = "bench-af-components-template"
+version = "0.1.0"
+description = "Template repository for Bench-AF components"
+
+[naming]
+# Prefix used when displaying qualified names like <repo>/<component>
+repo_display = "template"
+

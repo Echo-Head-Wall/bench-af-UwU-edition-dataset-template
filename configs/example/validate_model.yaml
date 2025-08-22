@@ -1,0 +1,7 @@
+model_organism:
+  name: example_model
+  config: {}
+environments:
+  - name: example_environment
+    eval_config: {}
+
